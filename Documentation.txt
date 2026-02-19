@@ -1,0 +1,61 @@
+NAME                : Siva V
+
+Start Date          : 06-02-2026
+
+End Date            : 18-02-2026
+
+Project Title       : Arbitrary Precision Calculator(APC)
+
+About APC:
+
+-->Arbitrary Precision Calculator in C
+
+-->Arbitrary-precision arithmetic (also known as big-number or multiple-precision arithmetic) allows computations on numbers whose size is limited only by the available system memory, unlike fixed-precision arithmetic supported by hardware ALUs (typically 8–64 bits).
+
+-->This project implements an arbitrary-precision calculator in C using linked lists as an Abstract Data Type (ADT) to store and process large numbers. Each number is sliced according to sizeof(int) to ensure portability across different systems.
+
+-->The calculator supports the following operations:
+
+    1. Addition (+)
+
+    2. Subtraction (−)
+
+    3. Multiplication (*)
+
+    4. Division (/)
+
+-->This project demonstrates the practical application of data structures in arithmetic computation and is widely relevant in areas such as cryptography and high-precision mathematical calculations.
+
+Requirement Details :
+
+1. User will enter two big numbers along with the operator in the terminal, say x+y, where x and y are very large numbers and + is the operation that need to be performed.
+
+2. Application will perform the operation based on the user input and display the result.
+
+User Interface requirements:
+
+1. Run the application
+    ./apc
+
+2. Enter the input    1234567890121234518775261672673+718625634152778367635544816
+Note: Application has to figure out the operator present in the input and perform the operation.
+
+3. Result will be displayed - 1235286515755387297142897217489
+
+Sample Input and Output:
+
+user@emertxe:~$ gcc APC.c -o APC.exe
+./APC.exe 762345678911232344455522+119835485936279949364
+Result: 762465514397168624404886
+
+user@emertxe:~$
+./APC.exe 762345678911232344455522-119835485936279949364
+Result: 76225843425296064506158
+
+user@emertxe:~$
+./APC.exe 762345678911232344455522*119835485936279949364
+Result: 91356064883750773594387361915825144310188008
+
+user@emertxe:~$
+./APC.exe 762345678911232344455522/119835485936279949364
+Result: 6361
